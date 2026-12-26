@@ -63,3 +63,19 @@ img {
     object-fit: cover;
     margin: 0;
 }
+.welcome {
+    background-color: white;
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.welcome h2 {
+    color: #69516F;
+    font-size: 28px;
+}
+
+.welcome p {
+    color: #333;
+    font-size: 16px;
+}
